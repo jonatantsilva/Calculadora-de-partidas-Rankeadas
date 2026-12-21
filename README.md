@@ -29,7 +29,7 @@ A função `calcularRankeadas(vitorias, derrotas)` recebe a quantidade de vitór
 ## 💬 Saída
 
 ```text
-O Herói tem de saldo de {saldoVitorias} está no nível de {nivel}
+O Herói  ${jogador.nome} tem um saldo de ${resultado.saldoVitorias} vitórias e está no nível ${resultado.nivelHeroi}
 ```
 
 ## ▶️ Como executar
