@@ -39,3 +39,7 @@ Certifique-se de ter o [Node.js](https://nodejs.org/) instalado e execute no ter
 ```bash
 node index.js
 ```
+```text
+by : JonatanTs
+```
+
